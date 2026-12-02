@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T01:11:18.909Z",
-  "currentNodeId": "ac_verify",
+  "currentNodeId": "review_mode",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -574,12 +574,26 @@
       },
       "retryCount": 0,
       "startedAt": "2026-12-02T01:17:58.296Z"
+    },
+    "ac_verify": {
+      "completedAt": "2026-12-02T01:18:00.568Z",
+      "nodeId": "ac_verify",
+      "outcome": "success",
+      "output": "BLOCKED AC #7: PR CI log shows that `actions/setup-node` resolved Node `24.x` from `package.json`. — Requires the post-push GitHub Actions log; no PR CI run is available in this implement sandbox.\nBLOCKED AC #8: In a fresh checkout, `mise ls --current node` shows `24.x` from `package.json` (needs `idiomatic_version_file_enable_tools` to include `node`, which `ax doctor` sets after AI-5532). — mise is not installed in the sandbox, and this probe depends on the AI-5532 post-merge mise setting; mise ls --current node cannot run here.\nAll other ACs pass; the blocked ACs above are tagged for out-of-sandbox verification. Proceeding — the PR must list them under Human Verification Required.\nSTATUS:success",
+      "outputCapture": {
+        "capturedLength": 707,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 707,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T01:18:00.290Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5569",
   "status": "running",
-  "updatedAt": "2026-12-02T01:17:58.317Z",
+  "updatedAt": "2026-12-02T01:18:00.570Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/dotenvx-next",
@@ -730,6 +744,19 @@
       "handler": "tool",
       "outcome": "success",
       "totalDurationMs": 20,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "ac_verify": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 278,
       "usage": {
         "cacheReadTokens": 0,
         "cacheWriteTokens": 0,
