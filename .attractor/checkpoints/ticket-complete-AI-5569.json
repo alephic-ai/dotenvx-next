@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T01:11:18.909Z",
-  "currentNodeId": "verify",
+  "currentNodeId": "ac_verify",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -560,12 +560,26 @@
       },
       "retryCount": 0,
       "startedAt": "2026-12-02T01:17:54.786Z"
+    },
+    "verify": {
+      "completedAt": "2026-12-02T01:17:58.316Z",
+      "nodeId": "verify",
+      "outcome": "success",
+      "output": "Verification skipped: no verification command configured for this repository",
+      "outputCapture": {
+        "capturedLength": 76,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 76,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T01:17:58.296Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5569",
   "status": "running",
-  "updatedAt": "2026-12-02T01:17:56.325Z",
+  "updatedAt": "2026-12-02T01:17:58.317Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/dotenvx-next",
@@ -703,6 +717,19 @@
       "handler": "tool",
       "outcome": "success",
       "totalDurationMs": 1538,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "verify": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 20,
       "usage": {
         "cacheReadTokens": 0,
         "cacheWriteTokens": 0,
