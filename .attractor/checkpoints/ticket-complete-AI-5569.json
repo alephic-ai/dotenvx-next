@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T01:11:18.909Z",
-  "currentNodeId": "test",
+  "currentNodeId": "verify",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -546,12 +546,26 @@
       },
       "retryCount": 0,
       "startedAt": "2026-12-02T01:17:47.489Z"
+    },
+    "test": {
+      "completedAt": "2026-12-02T01:17:56.324Z",
+      "nodeId": "test",
+      "outcome": "success",
+      "output": "RUN  v4.1.10 /vercel/sandbox/project\n\n ✓ src/index.test.ts (11 tests) 22ms\n\n Test Files  1 passed (1)\n      Tests  11 passed (11)\n   Start at  01:17:55\n   Duration  348ms (transform 28ms, setup 0ms, import 209ms, tests 22ms, environment 0ms)\n\n\n$ vitest\nstderr | src/index.test.ts > loadEnv > leaves undecryptable values as ciphertext when not deployed\n☠ [DECRYPTION_FAILED] could not decrypt FOO. fix: [https://github.com/dotenvx/dotenvx/issues/757]",
+      "outputCapture": {
+        "capturedLength": 449,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 449,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T01:17:54.786Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5569",
   "status": "running",
-  "updatedAt": "2026-12-02T01:17:52.665Z",
+  "updatedAt": "2026-12-02T01:17:56.325Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/dotenvx-next",
@@ -676,6 +690,19 @@
       "handler": "tool",
       "outcome": "success",
       "totalDurationMs": 5175,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "test": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 1538,
       "usage": {
         "cacheReadTokens": 0,
         "cacheWriteTokens": 0,
