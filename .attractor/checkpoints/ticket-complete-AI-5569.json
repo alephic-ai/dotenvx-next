@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T01:11:18.909Z",
-  "currentNodeId": "review_mode",
+  "currentNodeId": "build_review_packet",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -588,12 +588,20 @@
       },
       "retryCount": 0,
       "startedAt": "2026-12-02T01:18:00.290Z"
+    },
+    "review_mode": {
+      "completedAt": "2026-12-02T01:18:02.875Z",
+      "nodeId": "review_mode",
+      "outcome": "success",
+      "output": "Conditional branch at \"review_mode\"",
+      "retryCount": 0,
+      "startedAt": "2026-12-02T01:18:02.875Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5569",
   "status": "running",
-  "updatedAt": "2026-12-02T01:18:00.570Z",
+  "updatedAt": "2026-12-02T01:18:02.876Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/dotenvx-next",
@@ -757,6 +765,19 @@
       "handler": "tool",
       "outcome": "success",
       "totalDurationMs": 278,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "review_mode": {
+      "handler": "conditional",
+      "outcome": "success",
+      "totalDurationMs": 0,
       "usage": {
         "cacheReadTokens": 0,
         "cacheWriteTokens": 0,
