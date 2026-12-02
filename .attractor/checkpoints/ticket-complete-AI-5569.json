@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T01:11:18.909Z",
-  "currentNodeId": "verify_plan",
+  "currentNodeId": "plan_size_gate",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -420,12 +420,26 @@
         "inputTokens": 48,
         "outputTokens": 23298
       }
+    },
+    "verify_plan": {
+      "completedAt": "2026-12-02T01:15:26.215Z",
+      "nodeId": "verify_plan",
+      "outcome": "success",
+      "output": "Plan found\nac.json valid\nplan-meta-draft.json validated (1 task titles, 1 files)",
+      "outputCapture": {
+        "capturedLength": 80,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 80,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T01:15:25.607Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5569",
   "status": "running",
-  "updatedAt": "2026-12-02T01:15:23.868Z",
+  "updatedAt": "2026-12-02T01:15:26.216Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/dotenvx-next",
@@ -478,6 +492,19 @@
         "costUsd": 1.1664750000000002,
         "inputTokens": 48,
         "outputTokens": 23298
+      },
+      "visits": 1
+    },
+    "verify_plan": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 608,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
       },
       "visits": 1
     }
