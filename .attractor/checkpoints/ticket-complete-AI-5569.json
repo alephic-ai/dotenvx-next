@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T01:11:18.909Z",
-  "currentNodeId": "plan_review_gate",
+  "currentNodeId": "commit_plan",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -448,12 +448,27 @@
       },
       "retryCount": 0,
       "startedAt": "2026-12-02T01:15:27.932Z"
+    },
+    "plan_review_gate": {
+      "completedAt": "2026-12-02T01:15:29.985Z",
+      "nodeId": "plan_review_gate",
+      "marker": "plan_band_skip",
+      "outcome": "success",
+      "output": "plan_band_skip",
+      "outputCapture": {
+        "capturedLength": 14,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 14,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T01:15:29.981Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5569",
   "status": "running",
-  "updatedAt": "2026-12-02T01:15:28.243Z",
+  "updatedAt": "2026-12-02T01:15:29.986Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/dotenvx-next",
@@ -526,6 +541,19 @@
       "handler": "tool",
       "outcome": "success",
       "totalDurationMs": 310,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "plan_review_gate": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 4,
       "usage": {
         "cacheReadTokens": 0,
         "cacheWriteTokens": 0,
